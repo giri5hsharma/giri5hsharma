@@ -2,7 +2,7 @@
 
 <img src="./signals/bio.svg" width="100%" alt="I study Robotics &amp; Automation at Symbiosis Institute of Technology. I like working on systems where I can follow one thing all the way through: a submission from a student’s editor to a grade, or a camera detection to a pan-and-tilt command."/>
 
-<img src="./signals/transmission.svg" width="100%" alt="wake the f*** up samurai, we have a repo to push! / third year netrunner"/>
+<img src="./signals/transmission.svg" width="100%" alt="wake the f*** up samurai, we have a repo to push! / third year netrunner, building across the Cyberspace"/>
 
 <h2><img src="./signals/stack-heading.svg" width="100%" alt="Tech stack"/></h2>
 
