@@ -2,6 +2,8 @@
 
 <img src="./signals/bio.svg" width="100%" alt="I study Robotics &amp; Automation at Symbiosis Institute of Technology. I like working on systems where I can follow one thing all the way through: a submission from a student’s editor to a grade, or a camera detection to a pan-and-tilt command."/>
 
+<img src="./signals/transmission.svg" width="100%" alt="wake the f*** up samurai, we have a repo to push! / third year netrunner"/>
+
 <h2><img src="./signals/stack-heading.svg" width="100%" alt="Tech stack"/></h2>
 
 <p><strong>Languages</strong>&nbsp; <img src="./signals/badges/python.svg" alt="Python"/> <img src="./signals/badges/cpp.svg" alt="C++"/> <img src="./signals/badges/javascript.svg" alt="JavaScript"/> <img src="./signals/badges/sql.svg" alt="SQL"/> <img src="./signals/badges/bash.svg" alt="Bash"/></p>
